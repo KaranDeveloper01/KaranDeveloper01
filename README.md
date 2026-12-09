@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Karan
 
-<!--
-**KaranDeveloper01/KaranDeveloper01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Computer Science student learning backend development.
 
-Here are some ideas to get you started:
+## What I'm working on
+- Rebuilding a backend project from scratch (Node.js, REST APIs, MongoDB), without tutorials
+- Practising DSA daily in Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack I'm learning
+Python · JavaScript · Node.js · Express · MongoDB · SQL · Git
+
+## Looking for
+Startup internship or junior backend roles (Jaipur or remote)
+
+## Find me
+LinkedIn: https://www.linkedin.com/in/karan-kalyana-03bb4529b/
